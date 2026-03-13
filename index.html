@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyFusion | Premium Keychain & USB</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+
+    <!-- HEADER (Logo Only) -->
+    <header>
+        <div class="header-container">
+            <img src="keyfusionlogo-removebg-preview.png" alt="KeyFusion Logo" class="nav-logo">
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="keyfusionlogo-removebg-preview.png" alt="KeyFusion Logo" class="main-hero-logo">
+            <h1>KeyFusion</h1>
+            <p>The Smart Combination of Keychain and USB Holder</p>
+            <button onclick="learnMore()">Explore Now</button>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <h2>About KeyFusion</h2>
+        <p>The KeyFusion MultiTool Keychain is a compact physical device that combines a key holder and a USB flash drive, allowing users to carry keys and digital storage together conveniently and in an organized manner. Lightweight and easy to attach to
+            bags or pockets, the USB component is available in capacities of 16GB, 32GB, or 64GB and is protected by a durable metal or aluminum casing to guard against dust and scratches. The design may include a rotating or locking mechanism to secure
+            the keys, making it practical for students, office workers, and IT users who frequently transfer files. By combining two essential tools into one, the KeyFusion MultiTool Keychain offers a portable, efficient, and user-friendly solution.</p>
+        <p><strong>Target Market:</strong> Anyone who wants convenience and efficiency in carrying digital storage and keys.</p>
+        <p><strong>USP:</strong> Compact, secure, and stylish all-in-one design.</p>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="features">
+        <h2>Product Features</h2>
+        <div class="feature-container">
+            <div class="card">
+                <h3>Compact Design</h3>
+                <p>Lightweight and easy to carry anywhere.</p>
+            </div>
+            <div class="card">
+                <h3>Secure Holder</h3>
+                <p>Keeps your USB drive safe and attached to keys.</p>
+            </div>
+            <div class="card">
+                <h3>Durable Material</h3>
+                <p>Metal casing for maximum protection and longevity.</p>
+            </div>
+            <div class="card">
+                <h3>Multiple Storage</h3>
+                <p>Available in 16GB, 32GB, and 64GB options.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="pricing">
+        <h2>Pricing & Packages</h2>
+        <p class="price-tag">₱300 – ₱400</p>
+        <button class="buy-btn" onclick="buyNow()">Order Now</button>
+        <p class="promo-text">Limited time offer: Free shipping for first 50 orders!</p>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-item">
+                    <h3>📍 Location</h3>
+                    <p>Sariaya, Quezon, Philippines</p>
+                </div>
+                <div class="info-item">
+                    <h3>📧 Email</h3>
+                    <p>Kelvinrosales@keyfusion.com</p>
+                </div>
+                <div class="info-item">
+                    <h3>📞 Phone</h3>
+                    <p>+63 951 654 4884</p>
+                </div>
+                <div class="info-item">
+                    <h3>Follow Us</h3>
+                    <p>
+                        <a href="#">Facebook</a> |
+                        <a href="#">Instagram</a> |
+                        <a href="#">Twitter</a>
+                    </p>
+                </div>
+            </div>
+
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 KeyFusion | Batangas City, Philippines</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
